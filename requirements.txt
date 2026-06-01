@@ -1,0 +1,6 @@
+# Voice
+    SpeechRecognition
+    pyttsx3
+    pyAudio 
+# Utilities
+    requests
